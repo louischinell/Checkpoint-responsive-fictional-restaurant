@@ -1,3 +1,4 @@
+
 body {
     background-color: rgb(253, 231, 207);
 }
@@ -37,7 +38,7 @@ background-color: #5e2020;
     justify-content: space-around;
 }
 
-h5, #contact, #menu, #aboutus {
+h5, #contact, #menu, #aboutus, .seemore {
     color: #5e2020;
 }
 
@@ -45,4 +46,13 @@ h5, #contact, #menu, #aboutus {
     background-color: rgba(255, 255, 255, 0.51);
     height: fit-content;
     padding: 3rem;
+}
+
+.card img {
+    max-height: 15rem;
+}
+
+.price {
+    color: #5e2020;
+    font-size: large;
 }
