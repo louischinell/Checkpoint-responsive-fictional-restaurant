@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(253, 231, 207);
+}
+
+.navbar {
+    background-color: #5e2020;
+}
+
+
+.hero-section {
+    background-image: url('https://img.freepik.com/photos-gratuite/galettes-pommes-terre-garnies-galettes-boeuf-cordes-chaussures_140725-5889.jpg?semt=ais_hybrid&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+.hero-section .container {
+    background-color: rgba(101, 101, 101, 0.414);
+    width: fit-content;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    background-color: brown;
+    border: 0;
+}
+
+.btn:hover {
+background-color: #5e2020;
+}
+
+.flexy {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+h5, #contact, #menu, #aboutus {
+    color: #5e2020;
+}
+
+.abtsection {
+    background-color: rgba(255, 255, 255, 0.51);
+    height: fit-content;
+    padding: 3rem;
+}
